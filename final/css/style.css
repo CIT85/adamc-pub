@@ -1,0 +1,400 @@
+* {
+    box-sizing: border-box;
+}
+
+/* General Page Styles */
+
+body {
+    background-color: #F9FAFB;
+    font-family: Georgia, 'Times New Roman', sans-serif;
+    color: black;
+    font-size: 1.125rem;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+.wrapper {
+    inline-size: 100%;
+    max-inline-size: 1100px;
+    margin-inline: auto;
+    padding-inline: 1rem;
+}
+
+
+
+img, figure { max-inline-size: 100%; }
+
+/* Primary Color */
+h1 {
+    color: #6D5DFB;
+    font-size: 2rem;
+    text-align: center;
+    line-height: 1.1;
+
+     @media (width > 720px) {
+        font-size: 2.5rem;
+    }
+}
+
+/* Accent Color */
+h2 {
+    color: #F5B942;
+    font-size: 1.25rem;
+    line-height: 1.1;
+
+    @media (width > 720px) {
+        font-size: 1.5rem;
+    }
+}
+
+/* Navagation Styles */
+
+
+.site-header {
+    background-color: #F5B942;
+}
+
+.site-header > .wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;  
+}
+
+
+.site-title {
+    color: #22466c;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-list {
+   margin: 0;
+    padding: 0;
+    list-style: none;
+
+    display: flex;
+    gap: 1rem;
+
+}
+
+.active-page {
+    color: white;
+    background-color: #6D5DFB;
+}
+
+.feature-grid {
+    display: grid;
+
+    grid-template-columns: 1fr;
+    gap: 60px;
+
+    margin-block-start: 75px;
+
+     @media (width > 720px) {
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+    }
+}
+
+.feature-grid img {
+    inline-size: 100%;
+    block-size: auto;
+    display: block;
+}
+
+.feature-grid figure,
+.feature-grid section {
+    margin: 0;
+}
+
+
+figcaption {
+    margin-top: 1rem;
+    padding: 1rem;
+    background-color: #F0EAFF;
+    border-left: 5px solid #6D5DFB;
+    border-radius: 5px;
+    color: #333333;
+    font-size: 1rem;
+    font-style: italic;
+}
+
+
+.lore-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+
+    @media (width > 720px) {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.worldbuilding-steps {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+
+    @media (width > 720px) {
+        grid-template-columns: 1fr 1fr 1fr;
+        align-items: center;
+    }
+}
+
+.worldbuilding-step {
+    min-width: 0;
+    margin: 0;
+    padding: 1.25rem;
+    background-color: #F9FAFB;
+    border: 2px solid #9b83c5;
+    border-radius: 12px;
+}
+
+.worldbuilding-step .step-label {
+    margin-block-start: 0;
+    color: #6D5DFB;
+    font-size: 0.875rem;
+    font-weight: bold;
+}
+
+.worldbuilding-step h3 {
+    margin-block: 0.25rem 0.75rem;
+    color: #6D5DFB;
+}
+
+.media-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+
+    @media (width > 720px) {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    @media (width > 1000px) {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+.info-card {
+    background-color: #F9FAFB;
+    border: 2px solid #9b83c5;
+    border-radius: 12px;
+    padding: 1.25rem;
+}
+
+.info-card h3 {
+    color: #6D5DFB;
+    margin-block-start: 0;
+}
+
+
+
+/* Footer Styles */
+footer {
+    background-color: #F5B942;
+    text-align: center;
+    padding: 20px;
+
+}
+
+a {
+    color: #22558d;
+    
+}
+
+a:hover {
+    color: #db0d0d;
+}
+
+a:focus {
+    color: #db0d0d;
+    outline: 2px solid #6D5DFB;
+}
+
+section {
+    margin-block: 75px;
+    background-color: #f0eaff;
+    border: 2px solid #9b83c5;
+    border-radius: 12px;
+    padding: 2rem;
+}
+
+
+.cta-box {
+    max-width: 650px;
+    margin: 60px;
+    margin-inline: auto;
+    background-color: #F5B942;
+    color: black;
+    padding: 30px;
+    border: 5px solid rgb(121, 78, 251);
+    text-align: center;
+    background-image: url("../images/soft-gray-geometric-mosaic.jpg");
+    background-repeat: repeat;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.8);
+}
+
+.cta-box a {
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.8);
+}
+
+.highlight-text {
+    background-color: #c1c1ef;
+    color: #6D5DFB;
+    padding: 0.35rem;
+    border-radius: 4px;
+}
+
+section.cta-box .cta-heading {
+    color: #6D5DFB;
+}
+
+.cta-button {
+    background-color: #22466c;
+    color: #F5B942;
+    text-decoration: none;
+    padding: 10px 20px;
+
+}
+
+.cta-button:hover {
+    color: #6D5DFB;
+}
+
+.nav-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+
+    @media (width <= 720px) {
+        justify-content: center;
+        gap: 0.25rem;
+    }
+}
+
+.nav-link {
+    text-decoration: none;
+    padding: 10px 15px;
+    border: 2px solid transparent;
+
+     @media (width <= 720px) {
+        padding: 8px 7px;
+        font-size: 0.95rem;
+    }
+}
+
+.nav-link:hover {
+    color: white;
+    background-color: #6D5DFB;
+}
+
+main li::marker {
+    content: "⚡ ";
+    color: #6D5DFB;
+    font-size: 1.1rem;
+
+}
+
+
+.footer-link {
+    text-decoration: none;
+}
+
+.hero-section {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url("../images/videogame-stories.jpg");
+    background-size: cover;
+    background-position: center top;
+    color: white;
+    min-height: 60vh;
+    padding: 2rem;
+}
+
+.hero-section .tag-line {
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
+
+.swatch {
+    height: 150px;
+    width: 100%;
+    margin-block-end: 20px;
+    padding: 20px;
+    border: 5px dashed black;
+    /* Default Border */
+    border-radius: 15px;
+    color: white;
+    /* Default text color inside boxes */
+}
+
+/* UNIQUE STYLES: Update the HEX codes below */
+
+/* 1. Primary Color */
+.primary {
+    background-color: #6D5DFB;
+    /* CHANGE THIS */
+    color: black;
+}
+
+/* 2. Accent Color */
+.accent {
+    background-color: #F5B942;
+    /* CHANGE THIS */
+    color: black;
+}
+
+/* 3. Text/Light Color */
+.text {
+    background-color: #F9FAFB;
+    /* CHANGE THIS */
+    color: black;
+    /* Dark text for light background */
+}
+
+/* Final W3C Validation Check: Passed 11/21/2026*/
+
+section.subpage-hero {
+    margin: 1.5rem ;
+    padding: 1.5rem ;
+    background-color: #6D5DFB;
+    border: 0;
+    border-bottom: 5px solid #F5B942;
+    border-radius: 0;
+    color: #F9FAFB;
+}
+
+.subpage-eyebrow {
+    margin: 0.4rem;
+    color: #F5B942;
+    font-size: 0.875rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.05rem;
+}
+
+section.subpage-hero h1 {
+    margin: 0.65rem;
+    color: #FFFFFF;
+    text-align: left;
+    font-size: 1.8rem;
+
+    @media (width > 720px) {
+        font-size: 2.25rem;
+    }
+}
+
+.subpage-hero-intro {
+    max-width: 760px;
+    margin: 0;
+    color: #FFFFFF;
+    font-size: 1rem;
+}
